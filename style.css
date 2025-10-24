@@ -1,0 +1,25 @@
+*{
+    font-family: 'Comic Sans MS', cursive;
+}
+
+a
+{
+	color: white;
+}
+
+header{
+	height: 100px;
+}
+
+footer{
+    height: 60px;
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+
